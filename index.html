@@ -44,8 +44,17 @@ body {
   border-bottom: 1px solid var(--border);
 }
 
-.nav-inner {
+/* .nav-inner {
   max-width: 1180px;
+  margin: auto;
+  padding: 12px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+} */
+
+.nav-inner {
+  width: 100%;
   margin: auto;
   padding: 12px 24px;
   display: flex;
@@ -69,13 +78,22 @@ body {
   color: var(--primary);
 }
 
-/* 主体布局 */
+/* /* 主体布局 */
 .wrapper {
   max-width: 1180px;
   margin: 36px auto;
   padding: 0 24px;
   display: grid;
   grid-template-columns: 310px 1fr;
+  gap: 32px;
+} */
+
+.wrapper {
+  width: 100%;
+  margin: 36px auto;
+  padding: 0 24px;
+  display: grid;
+  grid-template-columns: 310px minmax(0, 1fr);
   gap: 32px;
 }
 
